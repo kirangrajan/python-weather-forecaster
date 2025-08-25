@@ -1,0 +1,119 @@
+ body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #74b9ff, #0984e3);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.header {
+    background: #2d3436;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 0;
+    width: 100%;
+}
+
+.grid-header {
+    background: #636e72;
+    color: white;
+    padding: 15px;
+    font-weight: 600;
+    border-right: 1px solid #5a6268;
+}
+
+.grid-header:last-child {
+    border-right: none;
+}
+
+.grid-cell {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e8e8e8;
+    border-right: 1px solid #e8e8e8;
+    display: flex;
+    align-items: center;
+}
+
+.grid-cell:last-child {
+    border-right: none;
+}
+
+.forecast-row {
+    display: contents;
+}
+
+.forecast-row:hover .grid-cell {
+    background: #f8f9fa;
+}
+
+.temperature {
+    font-weight: bold;
+}
+
+.summary {
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.summary.freezing { background: #0984e3; }
+.summary.bracing { background: #74b9ff; }
+.summary.chilly { background: #00cec9; }
+.summary.cool { background: #00b894; }
+.summary.mild { background: #fdcb6e; }
+.summary.balmy { background: #e17055; }
+.summary.warm { background: #fd79a8; }
+.summary.sweltering { background: #e84393; }
+.summary.scorching { background: #d63031; }
+
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: #636e72;
+}
+
+.error {
+    background: #fab1a0;
+    color: #2d3436;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.refresh-btn {
+    background: #0984e3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 20px;
+    font-size: 1rem;
+}
+
+.refresh-btn:hover {
+    background: #74b9ff;
+}
